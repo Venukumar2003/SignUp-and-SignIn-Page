@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and registration</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="form-box">
+
+            <!-- <h1> Sign Up</h1> -->
+            <form class="form">
+
+                <h1 id="title"> Sign Up</h1>
+                <div class="input-group">
+
+                    <div class="input-field" id="nameField">
+                        <i class="ri-user-fill"></i>
+                        <input type="text" placeholder="Enter name">
+
+                    </div>
+
+                    <div class="input-field">
+                        <i class="ri-mail-line"></i>
+                        <input type="email" placeholder="Enter Email">
+
+                    </div>
+
+                    <div class="input-field">
+                        <i class="ri-lock-fill"></i>
+                        <input type="password" placeholder="Enter Password">
+
+                    </div>
+
+                </div>
+                <p>Forgot password <a href="#"> Click Here!</a></p>
+
+
+                <button type="button" id="signUpBtn"> Sign Up</button>
+                <button type="button" id="signInBtn" class="disable"> Sign In</button>
+
+
+                
+
+            </form>
+
+
+        </div>
+    </div>
+
+
+    <script>
+        let signUpBtn = document.getElementById("signUpBtn");
+        let signInBtn = document.getElementById("signInBtn");
+        let nameField = document.getElementById("nameField");
+        let title = document.getElementById("title");
+
+
+        signInBtn.onclick = function(){
+            nameField.style.maxHeight= "0";     // hide the name field id//
+            title.innerHTML = "Sign In";
+
+            signUpBtn.classList.add("disable");
+            signInBtn.classList.remove("disable");
+
+        }
+
+        signUpBtn.onclick = function(){
+            nameField.style.maxHeight= "65px";     // hide the name field id//
+            title.innerHTML = "Sign Up";
+
+            signUpBtn.classList.remove("disable");
+            signInBtn.classList.add("disable");
+
+        }
+
+
+        
+    </script>
+
+</body>
+
+</html>
